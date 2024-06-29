@@ -1,12 +1,6 @@
 <a name="readme-top"></a>
 
 # 09 - Homework - Recursion vs. Iteration
-Due: Fri Jul 5, 2024 11:59pmDue: Fri Jul 5, 2024 11:59pm
-ungraded
-Attempt
-In Progress
-NEXT UP: Submit Assignment
-Unlimited Attempts Allowed
 
 For this assignment we will compare the efficiency of recursive and iterative solutions to the same problem.  We will use the Fibonacci sequence as an example algorithm to compare, subjectively, the performance.
 
@@ -48,7 +42,9 @@ print "The iterative value is: "
 print iterfib(n)
 print a newline
 
-Run the program first with a small value for i.  There should be very little difference between the two (print out the value after each call to a method/function).  Then run it with a value greater than 40.  You should see a substantial difference in the execution times for the recursive and iterative solutions.
+Run the program first with a small value for i.  There should be very little difference between the two (print out the value after each call to a method/function).  Then run it with a value greater than 40.  You should see a substantial difference in the execution times for the recursive and iterative solutions. 
+
+If you’re interested in efficiency, the iterative method is preferable for computing Fibonacci numbers. 
 
 ![p](https://github.com/bell-kevin/cs2130summer2024markHusonHomework13/blob/main/Screenshot%20from%202024-06-28%2021-08-27.png)
 
